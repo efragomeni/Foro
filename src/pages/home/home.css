@@ -1,0 +1,32 @@
+.contenedor-principal {
+  margin: 2rem auto;
+  min-height: 50vh;
+  flex: 1;
+
+  display: flex;
+}
+.contenedor-principal-general {
+  /* border: 1px solid blue; */
+  flex: 0.8;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* align-items: center; */
+}
+.contenedor-principal-trending {
+  /* border: 1px solid green; */
+  flex: 0.2;
+}
+.contenedor-general {
+  flex: 0.8;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.contenedor-principal-trending {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}

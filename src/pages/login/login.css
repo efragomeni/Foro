@@ -1,0 +1,32 @@
+.contenedor-general-login {
+  height: 80vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+.contenedor-login {
+  flex: 0.8;
+  border-radius: 5px;
+  border: 1px solid var(--resaltar-recuadros);
+  box-shadow: 0 4px 4px var(--resaltar-recuadros);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.contenedor-login h3 {
+  /* align-items: ; */
+}
+
+.login-input {
+  background-color: transparent;
+  height: 2rem;
+  width: 80%;
+
+  border-radius: 5px;
+  border: 1px solid var(--resaltar-recuadros);
+  box-shadow: 0 4px 4px var(--resaltar-recuadros);
+}
