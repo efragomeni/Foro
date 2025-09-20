@@ -1,0 +1,8 @@
+nav {
+  /* border: 1px solid red; */
+  height: 3.5rem;
+  width: 97vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

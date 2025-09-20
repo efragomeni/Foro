@@ -1,0 +1,12 @@
+.contenedor-tema {
+  width: 80%;
+  height: 4rem;
+  border-radius: 5px;
+  border: 1px solid var(--resaltar-recuadros);
+  box-shadow: 0  4px 4px var(--resaltar-recuadros);
+
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  /* justify-content: space-around; */
+}

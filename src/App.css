@@ -1,0 +1,116 @@
+/* Reseteo */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Paleta de colores */
+:root {
+  --color-fondo: #fbfef9;
+  --texto: #080808;
+  --acentos: #f44708;
+  --resaltar-recuadros: #bababa73;
+  --resaltar-texto1: #3b60e4;
+  --resaltar-texto2: #7765e3;
+
+  /* Paleta: https://coolors.co/fbfef9-7765e3-000004-f44708-3b60e4 */
+}
+
+/* Body */
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--texto);
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* Estilo Listas */
+ul {
+  list-style: none;
+}
+
+/* Estilos anchor */
+a {
+  color: var(--texto);
+}
+
+/*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*/
+/*Esto iria en el css del componente que creemos.*/
+/*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*/
+
+/*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*/
+/*.*.*.*.*.*.*.*.*.*Home*.*.*.*.*.*.*.*.*.*.*.*.*./
+/*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*/
+
+.contenedor-principal {
+  margin: 2rem auto;
+  min-height: 50vh;
+  flex: 1;
+
+  display: flex;
+}
+.contenedor-principal-general {
+  /* border: 1px solid blue; */
+  flex: 0.8;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* align-items: center; */
+}
+.contenedor-principal-trending {
+  /* border: 1px solid green; */
+  flex: 0.2;
+}
+.contenedor-general {
+  flex: 0.8;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.contenedor-principal-trending {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*/
+/*.*.*.*.*.*.*.*.*.*Login*.*.*.*.*.*.*.*.*.*.*.*.*/
+/*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*.*/
+.contenedor-general-login {
+  height: 80vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+.contenedor-login {
+  flex: 0.8;
+  border-radius: 5px;
+  border: 1px solid var(--resaltar-recuadros);
+  box-shadow: 0 4px 4px var(--resaltar-recuadros);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.contenedor-login h3{
+  /* align-items: ; */
+}
+
+.login-input {
+  background-color: transparent;
+  height: 2rem;
+  width: 80%;
+
+  border-radius: 5px;
+  border: 1px solid var(--resaltar-recuadros);
+  box-shadow: 0 4px 4px var(--resaltar-recuadros);
+}
